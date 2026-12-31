@@ -992,12 +992,8 @@
             <span class="media-label">Final poster and modified Robotiq presenter</span>
           </div>
           <div class="media-slot has-media">
-            <video src="media/sel-ur-pick-cycle.mp4" muted autoplay loop playsinline controls></video>
+            <video src="sel-ur-pick-cycle.mp4" muted autoplay loop playsinline controls></video>
             <span class="media-label">UR waits for part-present, then picks and places (1.5x)</span>
-          </div>
-          <div class="media-slot has-media">
-            <video src="media/sel-presenter.mp4" muted autoplay loop playsinline controls></video>
-            <span class="media-label">Modified presenter singulating standoffs (2x)</span>
           </div>
         </div>
       </div>
@@ -1131,6 +1127,8 @@
         <li>Raised presentation reliability from ~50% to >99% with a 6.6 s average presentation time (15 s requirement) by redesigning the Robotiq presenter's 3D-printed rail fin and inserts</li>
         <li>Selected the final configuration from 24 logged trials and programmed the UR to wait for the presenter's part-present digital input</li>
       </ul>
+      <video src="sel-presenter.mp4" muted autoplay loop playsinline controls style="margin-top:1rem;width:220px;max-width:100%;border:1px solid var(--border);display:block;"></video>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:var(--muted2);margin-top:0.4rem;">Modified presenter singulating standoffs (2x)</p>
     </div>
 
     <div class="exp-item ">
@@ -1143,7 +1141,7 @@
         <li>Gave operators live meter-count and fault status by networking a Delta DVP-SA2 PLC, MS300 VFD, and DOP-107 HMI over Modbus RS-485</li>
         <li>Restored stable servo control on a CANopen network by root-causing node-ID and bus-off faults and editing EDS object dictionaries to enable PDO mapping</li>
       </ul>
-      <video src="media/meera-turret-doff.mp4" muted autoplay loop playsinline controls style="margin-top:1rem;width:220px;max-width:100%;border:1px solid var(--border);display:block;"></video>
+      <video src="meera-turret-doff.mp4" muted autoplay loop playsinline controls style="margin-top:1rem;width:220px;max-width:100%;border:1px solid var(--border);display:block;"></video>
       <p style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:var(--muted2);margin-top:0.4rem;">Turret doff: spindle change without stopping the winding drive</p>
     </div>
 
